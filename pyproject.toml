@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "release-artifact-coverage-map"
+version = "0.1.0a1"
+description = "FR: Vérifier la couverture des artefacts par plateforme | EN: Check release artifact coverage by target platform | ES: Comprobar la cobertura de artefactos por plataforma"
+requires-python = ">=3.11"
+license = "MIT"
+
+[project.scripts]
+release-artifact-coverage-map = "release_artifact_coverage_map.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["release_artifact_coverage_map*"]

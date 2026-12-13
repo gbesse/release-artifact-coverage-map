@@ -1,0 +1,16 @@
+{
+  "expected": [
+    "arm",
+    "x86"
+  ],
+  "artifacts": [
+    {
+      "target": "arm",
+      "name": "a.whl"
+    },
+    {
+      "target": "arm",
+      "name": "b.whl"
+    }
+  ]
+}
